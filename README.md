@@ -32,7 +32,8 @@
 ## Output:
 <img width="1920" height="1020" alt="Screenshot 2026-12-03 101714" src="https://github.com/user-attachments/assets/a90d18e2-9048-4c9f-a1b6-dba219e43efd" />
 <img width="1920" height="1020" alt="Screenshot 2026-12-03 101627" src="https://github.com/user-attachments/assets/4a630323-1c55-4bc1-8191-742004d36633" />
-<img width="1920" height="1020" alt="Screenshot 2026-12-03 101603" src="https://github.com/user-attachments/assets/b031e2f3-7617-4ea3-b951-931cc3471f1d" />
+=<img width="1920" height="1020" alt="Screenshot 2026-12-03 101603" src="https://github.com/user-attachments/assets/99dc2765-ec48-4e48-bb5f-098ae3cd432a" />
+
 
 
 
